@@ -1,0 +1,18 @@
+services:
+  lexguard:
+    build: .
+    ports:
+      - '127.0.0.1:7860:7860'
+    environment:
+      LEXGUARD_TOKEN: ${LEXGUARD_TOKEN:?Set LEXGUARD_TOKEN before starting}
+      PUBLIC_DEMO: '0'
+    volumes:
+      - audit:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+volumes:
+  audit:

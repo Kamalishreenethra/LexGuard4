@@ -1,0 +1,67 @@
+{
+  "measured_at_utc": "2026-12-09T17:44:42.927012+00:00",
+  "python": "3.13.7",
+  "dataset": "24 hand-authored synthetic examples; not independent or representative",
+  "dataset_sha256": "af550fbe24bd8842f9e800351b0c49c4f4b3ba4dccf79b2780a109c3410a3ff7",
+  "positive_label": "intended pressure/manipulation cue in synthetic context",
+  "n": 24,
+  "results": {
+    "always_neutral": {
+      "coverage": 1.0,
+      "elapsed_ms": 0.0,
+      "abstained": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.5,
+      "confusion_matrix": [
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          0
+        ]
+      ]
+    },
+    "phrase_rules": {
+      "coverage": 1.0,
+      "elapsed_ms": 7.2,
+      "abstained": 0,
+      "precision": 0.7,
+      "recall": 0.5833333333333334,
+      "f1": 0.6363636363636364,
+      "accuracy": 0.6666666666666666,
+      "confusion_matrix": [
+        [
+          9,
+          3
+        ],
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    "tfidf_logistic": {
+      "coverage": 1.0,
+      "elapsed_ms": 54.7,
+      "abstained": 0,
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.9230769230769231,
+      "accuracy": 0.9166666666666666,
+      "confusion_matrix": [
+        [
+          10,
+          2
+        ],
+        [
+          0,
+          12
+        ]
+      ]
+    }
+  }
+}

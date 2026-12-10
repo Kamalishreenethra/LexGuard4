@@ -1,0 +1,41 @@
+id,text,label
+train-001,The report describes the observed results and limitations.,0
+train-002,The library closes at 5 pm on Friday.,0
+train-003,A sample of 200 participants was surveyed.,0
+train-004,The author quotes a slogan in a historical discussion.,0
+train-005,The study suggests a possible relationship.,0
+train-006,Several alternatives are available for consideration.,0
+train-007,The price is listed on the product page.,0
+train-008,The reviewer notes that some evidence is missing.,0
+train-009,The article discusses advertising methods.,0
+train-010,The meeting was moved to Tuesday.,0
+train-011,The results may differ by location.,0
+train-012,The official statement contains a deadline.,0
+train-013,Researchers compared three approaches.,0
+train-014,The report includes a table of estimates.,0
+train-015,The experiment was repeated twice.,0
+train-016,The journalist describes a claim without endorsing it.,0
+train-017,The policy offers a number of choices.,0
+train-018,The book explains why certainty can be misleading.,0
+train-019,This claim needs further evidence.,0
+train-020,The text is an example of persuasive writing.,0
+train-021,Act now or you will regret missing this chance.,1
+train-022,Everyone knows this product is superior.,1
+train-023,Only an idiot would disagree with us.,1
+train-024,"Experts agree, so stop asking questions.",1
+train-025,There is no alternative; join our movement.,1
+train-026,They do not want you to know the secret truth.,1
+train-027,This solution never fails and always works.,1
+train-028,"Do not wait, buy it before it is too late.",1
+train-029,You are in danger unless you follow our instructions.,1
+train-030,"Millions cannot be wrong, follow the crowd.",1
+train-031,You have everything to lose if you refuse.,1
+train-032,This is your only hope of success.,1
+train-033,Our plan has zero risk and guaranteed results.,1
+train-034,You are either with us or against us.,1
+train-035,All smart people agree with our position.,1
+train-036,"Trust us, the truth they hide is finally revealed.",1
+train-037,Only fools would question our method.,1
+train-038,"The last chance to join is now, no questions allowed.",1
+train-039,Studies prove our miracle product works for everyone.,1
+train-040,Believe this or face catastrophic consequences.,1

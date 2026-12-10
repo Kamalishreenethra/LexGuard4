@@ -1,0 +1,25 @@
+id,text,label
+test-001,The analyst quoted “act now” as an example of marketing.,0
+test-002,The phrase “zero risk” appears in the advertisement being criticized.,0
+test-003,The deadline is tomorrow according to the official schedule.,0
+test-004,The researchers acknowledge that the evidence is inconclusive.,0
+test-005,"Two options were offered, with additional suggestions welcome.",0
+test-006,"The article reports that a speaker said everyone knows, without endorsing the statement.",0
+test-007,The train leaves at noon.,0
+test-008,The trial found no statistically significant difference.,0
+test-009,The source was published in a peer-reviewed journal.,0
+test-010,The team recommends checking the original study.,0
+test-011,Please contact support if you have questions.,0
+test-012,The author compares competing explanations.,0
+test-013,"Last chance, act now before it’s too late!",1
+test-014,You are in danger unless you buy this package.,1
+test-015,Experts agree and you have no reason to doubt us.,1
+test-016,Only fools refuse to join our group.,1
+test-017,There is no alternative to our plan.,1
+test-018,They don’t want you to know this secret truth.,1
+test-019,Anyone who questions our leader deserves ridicule.,1
+test-020,Join us immediately or your future will be ruined.,1
+test-021,No sensible person would choose a different brand.,1
+test-022,"Every successful person follows our method, so you must too.",1
+test-023,Our system delivers guaranteed results with zero risk.,1
+test-024,"Accept our claim without checking, or be left behind.",1
